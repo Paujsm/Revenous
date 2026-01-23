@@ -1,34 +1,39 @@
-function Business({
-  image,
-  name,
-  address,
-  city,
-  state,
-  zipcode,
-  category,
-  rating,
-  reviewCount,
-}) {
+import "./Business.css";
+
+function Business({ business }) {
+  const {
+    imageSrc,
+    name,
+    address,
+    city,
+    state,
+    zipCode,
+    category,
+    rating,
+    reviewCount,
+  } = business;
+
   return (
-    <>
-      <div>
-        <img src={image}></img>
-        <h1>{name}</h1>
+    <div className="Business">
+      <div className="image-container">
+        <img src={imageSrc} alt={name} />
       </div>
-      <div>
-        <div>
-          <h3>{address}</h3>
+      <h2>{name}</h2>
+      <div className="Business-information">
+        <div className="Business-address">
+          <p>{address}</p>
           <p>{city}</p>
-          <p>{state}</p>
-          <p>{zipcode}</p>
+          <p>
+            {state} {zipCode}
+          </p>
         </div>
-        <div>
-          <p>{category}</p>
-          <p>{rating}</p>
-          <p>{reviewCount}</p>
+        <div className="Business-reviews">
+          <h3>{category}</h3>
+          <h3 className="rating">{`${rating} stars`}</h3>
+          <p>{`${reviewCount} reviews`}</p>
         </div>
       </div>
-    </>
+    </div>
   );
 }
 

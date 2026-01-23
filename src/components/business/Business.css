@@ -1,0 +1,22 @@
+.Business {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.Business img {
+  width: 100%; /* La imagen ocupa todo el ancho de su celda */
+  height: 250px;
+  object-fit: cover; /* Recorta la imagen para que no se deforme */
+}
+
+.Business-information {
+  display: flex;
+  justify-content: space-between; /* Dirección a la izquierda, ratings a la derecha */
+  padding-top: 1px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
